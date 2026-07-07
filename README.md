@@ -18,7 +18,7 @@ My personal dev environment config — ghostty, tmux, neovim, and everything els
 ## New machine setup
 
 ```bash
-git clone https://github.com/craigsutton/dotfiles.git ~/dotfiles
+git clone https://github.com/suttyct/dotfiles.git ~/dotfiles
 cd ~/dotfiles
 ./install.sh
 ```
