@@ -1,2 +1,6 @@
 config/fabric/.env
-config/tmux/plugins/
+config/tmux/plugins/**
+config/filezilla/
+config/ghostty/config.bak
+config/tmux/tmux.conf.bak
+config/flutter/tool_state
