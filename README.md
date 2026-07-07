@@ -20,13 +20,19 @@ My personal dev environment config — ghostty, tmux, neovim, and everything els
 ```bash
 git clone https://github.com/suttyct/dotfiles.git ~/dotfiles
 cd ~/dotfiles
+claude
+```
+
+Claude reads `CLAUDE.md` automatically and installs all tools, sets up symlinks, and prints
+a post-install checklist. Requires [Claude Code](https://claude.ai/code) to be installed.
+
+**Manual alternative** (without Claude Code):
+
+```bash
 ./install.sh
 ```
 
-Then:
-
-1. Fill in `~/.config/fabric/.env` with your tokens (use `.env.example` as a reference)
-2. Open tmux and press `prefix + I` to install plugins
+Then install tools listed in `CLAUDE.md` manually.
 
 ## What's not included
 
